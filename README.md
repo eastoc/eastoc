@@ -17,6 +17,7 @@ My goal is to build intelligent agents that see, think, and act in the real worl
 
 - Building Agentic Robot.
 - Agentic RL.
+- EgoFlow, an embodied data asset manager
 
 ---
 
